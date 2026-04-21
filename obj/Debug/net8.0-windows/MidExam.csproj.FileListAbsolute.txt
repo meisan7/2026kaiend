@@ -1,0 +1,16 @@
+C:\Users\AWei\source\repos\MidExam\bin\Debug\net8.0-windows\MidExam.exe
+C:\Users\AWei\source\repos\MidExam\bin\Debug\net8.0-windows\MidExam.deps.json
+C:\Users\AWei\source\repos\MidExam\bin\Debug\net8.0-windows\MidExam.runtimeconfig.json
+C:\Users\AWei\source\repos\MidExam\bin\Debug\net8.0-windows\MidExam.dll
+C:\Users\AWei\source\repos\MidExam\bin\Debug\net8.0-windows\MidExam.pdb
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\MidExam.Form1.resources
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\MidExam.csproj.GenerateResource.cache
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\MidExam.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\MidExam.AssemblyInfoInputs.cache
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\MidExam.AssemblyInfo.cs
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\MidExam.csproj.CoreCompileInputs.cache
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\MidExam.dll
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\refint\MidExam.dll
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\MidExam.pdb
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\MidExam.genruntimeconfig.cache
+C:\Users\AWei\source\repos\MidExam\obj\Debug\net8.0-windows\ref\MidExam.dll
